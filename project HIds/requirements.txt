@@ -1,0 +1,8 @@
+PyQt6
+pyqtgraph
+psutil
+pywin32; sys_platform == 'win32'
+watchdog
+scikit-learn
+pandas
+numpy
